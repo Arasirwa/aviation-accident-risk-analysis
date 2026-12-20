@@ -183,8 +183,8 @@ Buy aircraft equipped for instrument flight, keep crews instrument-current, and 
 ## 💻 How to Run
 
 ```bash
-git clone https://github.com/Arasirwa/DSFT-13-END-OF-PHASE-PROJECT.git
-cd DSFT-13-END-OF-PHASE-PROJECT
+git clone https://github.com/Arasirwa/aviation-accident-risk-analysis.git
+cd aviation-accident-risk-analysis
 
 conda create --name aviation-risk python=3.10
 conda activate aviation-risk
